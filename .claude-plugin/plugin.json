@@ -1,0 +1,11 @@
+{
+  "name": "bobs-flow",
+  "version": "0.1.0",
+  "description": "面向日常开发的 AI Agent 需求对齐与决策工作流套装：包含先厘清再动手（/clarify-first）、单轮只答不改（/ask-only）与独立 Worktree 多方案原型对比（/proto-worktree）。",
+  "author": {
+    "name": "Bobs-k"
+  },
+  "homepage": "https://github.com/Bobs-k/bobs-flow",
+  "repository": "https://github.com/Bobs-k/bobs-flow",
+  "license": "MIT"
+}

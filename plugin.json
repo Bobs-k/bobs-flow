@@ -1,0 +1,17 @@
+{
+  "name": "bobs-flow",
+  "displayName": "Bobs Flow",
+  "version": "0.1.0",
+  "description": "面向日常开发的 AI Agent 需求对齐与决策工作流套装：包含先厘清再动手（/clarify-first）、单轮只答不改（/ask-only）与独立 Worktree 多方案原型对比（/proto-worktree）。",
+  "logo": "assets/logo.jpg",
+  "author": {
+    "name": "Bobs-k"
+  },
+  "homepage": "https://github.com/Bobs-k/bobs-flow",
+  "repository": "https://github.com/Bobs-k/bobs-flow",
+  "suggestedPrompts": [
+    "/clarify-first 先用大白话帮我理清这个需求并逐问采访，确认后再动手",
+    "/ask-only 只分析这段代码的问题和思路，不要改动任何文件",
+    "/proto-worktree 在独立 worktree 里帮我做 2-3 套交互方案对比"
+  ]
+}
