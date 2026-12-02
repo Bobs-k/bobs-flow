@@ -51,4 +51,4 @@ disable-model-invocation: true
 - 当用户明确拍板后：
   1. 输出一份可直接交给正式开发（如 `/poteto-mode`）的**设计决策摘要**：包含选定方案、关键交互与视觉细节、明确放弃的方向、可复用的参考片段位置（如有）。
   2. 清理一次性原型环境：停止原型开发服务器，执行 `git worktree remove <proto-path>` 并删除临时分支 `git branch -D proto/<slug>`。
-  3. **在新建的干净功能 worktree 中开展正式开发**：严禁直接回到 `main` / 主工作区改代码；基于干净基底新建独立功能 worktree（例如 `git worktree add -b feat/<slug> ../<repo>-feat-<slug> HEAD`），将设计决策摘要和该 worktree 路径/分支交接给正式开发流程。开发与验收完成后**先停留在 `feat/<slug>` worktree 中等待用户实测**，收到用户明确指令（如“合并”）后再合并回主分支并清理该功能 worktree。
+  3. **在新建的干净功能 worktree 中开展正式开发并交付体验版**：严禁直接回到 `main` / 主工作区改代码；基于干净基底新建独立功能 worktree（例如 `git worktree add -b feat/<slug> ../<repo>-feat-<slug> HEAD`），将设计决策摘要和该 worktree 路径/分支交接给正式开发流程。开发与自测完成后，**主动拉起隔离体验环境**（独立端口 / 隔离数据，绝不污染正式版）并附 **3–5 步大白话「上手体验指引」**停留在 `feat/<slug>` worktree 中等待用户实测；体验中如需微调则继续在同一 worktree 修改并刷新体验版；收到用户明确指令（如“合并”）后停掉临时服务、合并回主分支并清理该功能 worktree，**若项目存在本地正式版构建/打包脚本（如 macOS `.app`）则自动重新构建正式版**（不擅自 push 远端）。
